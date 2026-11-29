@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28 08:00",
+ "bijgewerkt": "2026-11-29 08:00",
  "versie": "1.23.0",
  "anwb_koerslijst": "https://www.anwb.nl/auto/koerslijst",
  "km_per_jaar": 12000,
@@ -38,8 +38,8 @@
    "naam": "Toyota Auris"
   }
  ],
- "aantal_bekeken": 1123,
- "aantal": 5,
+ "aantal_bekeken": 1113,
+ "aantal": 6,
  "autos": [
   {
    "id": "as24_5bd1a55d-a937-46cd-9b7d-cd6ea4be866a",
@@ -228,6 +228,54 @@
    "geplaatst": "2026-09-05",
    "eerst_gezien": "2026-10-27",
    "nieuw": false
+  },
+  {
+   "id": "mp_m2471116473",
+   "bron": "Marktplaats",
+   "merk": "Toyota",
+   "model": "Auris",
+   "titel": "Toyota Auris 1.8 Hybrid Comfort/NAVI/CAMERA/KLIMAAT/DEALER O",
+   "prijs": 8750,
+   "km": 243233,
+   "jaar": 2015,
+   "brandstof": "Hybride",
+   "plaats": "Aalsmeer",
+   "verkoper": "Autohandel Anwari",
+   "carrosserie": "Hatchback",
+   "bak": "Automaat",
+   "bedrijf": true,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2471116473-toyota-auris-1-8-hybrid-comfort-navi-camera-klimaat-dealer-o",
+   "foto": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1be8ea67-ec76-4866-a560-e559ee352aad?rule=ecg_mp_eps$_84.jpg",
+   "lengte": 4330,
+   "segment": "C",
+   "modelwoord": "auris",
+   "soort": "Hybride",
+   "gewicht": 1250,
+   "mrb": 49,
+   "verzekering": 31,
+   "brandstofkosten": 94,
+   "totale_kosten": 174,
+   "bereik_zomer": 800,
+   "bereik_winter": 800,
+   "score": 61.5,
+   "punten": {
+    "betrouwbaarheid": 29.8,
+    "bereik": 16.0,
+    "bouwjaar": 9.0,
+    "km": 0.5,
+    "kosten": 6.3
+   },
+   "betrouwbaarheid": 8.5,
+   "toelichting": "Ruimer dan de Yaris, zelfde techniek",
+   "levensduur_km": 320000,
+   "rest_jaar": 6,
+   "let_op": [
+    "Hoge kilometerstand"
+   ],
+   "kenteken": "JD-805-L",
+   "geplaatst": "2026-11-28",
+   "eerst_gezien": "2026-11-29",
+   "nieuw": true
   }
  ]
 }
