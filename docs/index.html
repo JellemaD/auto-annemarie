@@ -21,8 +21,8 @@ h2{font-size:1.15rem;margin:28px 0 12px}
 .top .foto{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--line);display:block;border-radius:13px 13px 0 0}
 .body{padding:12px 14px 14px}
 .rij{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.titel{font-weight:650;font-size:1.05rem;margin:0}
-.prijs{font-weight:700;font-size:1.15rem;white-space:nowrap}
+.titel{font-weight:650;font-size:1.05rem;margin:0;min-width:0;overflow-wrap:anywhere}   /* lange titels als "NAVI/CAMERA/KLIMAAT" breken af i.p.v. de prijs buiten beeld te duwen */
+.prijs{font-weight:700;font-size:1.15rem;white-space:nowrap;flex-shrink:0}
 .feiten{color:var(--muted);font-size:.92rem;margin:4px 0 8px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font-size:.78rem;padding:3px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600}
@@ -100,7 +100,7 @@ details p,details li{color:var(--muted);font-size:.92rem}
 <body>
 <main>
 <h1>🔌 Auto voor Annemarie</h1>
-<p class="sub">Elektrisch, plug-in, hybride of benzine · alleen automaat · alleen van bedrijven · geen stationwagens · max € 10.000 · minstens de compacte middenklasse (segment C) · heel Nederland<br><span id="stand">Laden…</span><br><a href="bladwijzer.html">Kenteken en km automatisch invullen bij de ANWB? Zet eenmalig de bladwijzer.</a></p>
+<p class="sub">Elektrisch, plug-in, hybride of benzine · alleen automaat · alleen van bedrijven · geen stationwagens · max € 10.000 (Kia Ceed € 11.000) · minstens de compacte middenklasse (segment C) · heel Nederland<br><span id="stand">Laden…</span><br><a href="bladwijzer.html">Kenteken en km automatisch invullen bij de ANWB? Zet eenmalig de bladwijzer.</a></p>
 
 <details id="criteria" class="criteria">
   <summary>Welke criteria gelden?</summary>

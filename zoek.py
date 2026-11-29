@@ -59,7 +59,7 @@ SEGMENT_NAAM = {'A': 'Stadsauto', 'B': 'Klein', 'C': 'Compacte middenklasse',
 # BMW i3 is weliswaar segment B, maar met 3.999 mm en vier zitplaatsen wil Durk hem zien).
 SEGMENT_UITZONDERING = {'i3': 'BMW i3'}
 TZ = ZoneInfo('Europe/Amsterdam')
-VERSIE = '1.23.0'       # ophogen bij elke release, zie docs/VERSIES.md
+VERSIE = '1.23.1'       # ophogen bij elke release, zie docs/VERSIES.md
 
 # Besluit Durk 22-11-2026: alleen aanbod van bedrijven, geen stationwagens, geen diesel, geen waterstof.
 ALLEEN_BEDRIJVEN = True

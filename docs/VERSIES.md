@@ -2,6 +2,11 @@
 
 Versienummer: `groot.klein.fix`. Bij elke release ophogen op **twee plekken**: `VERSIE` in `zoek.py` en hier. Het nummer gaat mee in `docs/data.json` en staat onderaan de site. Code-geschiedenis staat in git.
 
+## 1.23.1 — 29-11-2026
+
+- **Fix: prijs viel buiten beeld op de telefoon** (gemeld door Durk, filter "Nieuw vandaag"). Een lange titel zonder spaties ("Comfort/NAVI/CAMERA/KLIMAAT/DEALER") duwde de prijs rechts van het scherm. De titel breekt nu af (`overflow-wrap:anywhere`), de prijs krimpt niet.
+- Kopregel van de site noemt nu ook de uitzondering: "max € 10.000 (Kia Ceed € 11.000)".
+
 ## 1.23.0 — 27-11-2026
 
 - **Kia Ceed tot EUR 11.000** (besluit Durk: er is meestal nog wat af te praten). Nieuwe tabel `MAX_PRIJS_MODEL` en functie `max_prijs()` in `zoek.py`; de zoekopdrachten voor benzine (AutoScout24 `priceto`, Marktplaats `PriceCents`) en het filter gebruiken hem. De criteria op de site tonen de uitzondering ("Kia Ceed: tot € 11.000"). Andere modellen blijven op EUR 10.000.
