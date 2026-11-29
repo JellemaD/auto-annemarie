@@ -2,6 +2,11 @@
 
 Versienummer: `groot.klein.fix`. Bij elke release ophogen op **twee plekken**: `VERSIE` in `zoek.py` en hier. Het nummer gaat mee in `docs/data.json` en staat onderaan de site. Code-geschiedenis staat in git.
 
+## 1.24.0 — 29-11-2026
+
+- **Fix: garantietekst gold als schade** (gevonden door Durk). De Toyota Auris 1.8 Hybrid Now van Vaartland (HS-128-T, EUR 9.909) viel af op het woord "defect" uit de reclame voor hun servicepakket ("vrijwel elk defect ... is gedekt"). Zinnen over garantie, dekking, servicepakketten en eigen risico tellen nu niet meer mee bij de schadecontrole (`GARANTIE_ZIN`, `zonder_garantietekst()` in `zoek.py`). "Airco defect" in een gewone zin valt nog wel af.
+- Proefrun 29-11-2026: 1.012 bekeken, 6 op de site: 1 Kia Ceed en 5 Toyota Auris, waaronder HS-128-T (score 65,5).
+
 ## 1.23.1 — 29-11-2026
 
 - **Fix: prijs viel buiten beeld op de telefoon** (gemeld door Durk, filter "Nieuw vandaag"). Een lange titel zonder spaties ("Comfort/NAVI/CAMERA/KLIMAAT/DEALER") duwde de prijs rechts van het scherm. De titel breekt nu af (`overflow-wrap:anywhere`), de prijs krimpt niet.

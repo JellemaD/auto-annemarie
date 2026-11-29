@@ -59,7 +59,7 @@ SEGMENT_NAAM = {'A': 'Stadsauto', 'B': 'Klein', 'C': 'Compacte middenklasse',
 # BMW i3 is weliswaar segment B, maar met 3.999 mm en vier zitplaatsen wil Durk hem zien).
 SEGMENT_UITZONDERING = {'i3': 'BMW i3'}
 TZ = ZoneInfo('Europe/Amsterdam')
-VERSIE = '1.23.1'       # ophogen bij elke release, zie docs/VERSIES.md
+VERSIE = '1.24.0'       # ophogen bij elke release, zie docs/VERSIES.md
 
 # Besluit Durk 22-11-2026: alleen aanbod van bedrijven, geen stationwagens, geen diesel, geen waterstof.
 ALLEEN_BEDRIJVEN = True
@@ -920,6 +920,17 @@ DETAIL_SCHADE = [
     'movable', 'damaged', 'total loss', 'niet rijdend', 'niet rijdbaar', 'opknapper', 'defect',
     'airbag eruit', 'airbags eruit', 'airbag uit', 'gerepareerde schade', 'schadehistorie',
 ]
+# Zinnen over garantie en servicepakketten tellen niet mee bij de schadecontrole: "vrijwel elk
+# defect is gedekt" zegt niets over de auto zelf (fout gevonden door Durk 29-11-2026: een Auris
+# van Vaartland viel daardoor onterecht af).
+GARANTIE_ZIN = re.compile(r'garantie|gedekt|dekking|servicepakket|reparatiekosten|eigen risico|verzeker')
+
+
+def zonder_garantietekst(tekst):
+    zinnen = re.split(r'(?<=[.!?:])\s+|\n+', tekst)
+    return ' '.join(z for z in zinnen if not GARANTIE_ZIN.search(z))
+
+
 DETAIL_AANTAL = 100
 PER_SOORT = 25        # hoeveel kandidaten per soort de detailcontrole in gaan en op de site komen
 # Hoogstens zoveel van hetzelfde model per soort (besluit Durk 01-11-2026). Zonder deze grens
@@ -993,7 +1004,7 @@ def controleer_details(autos):
     for a in autos[:DETAIL_AANTAL]:
         try:
             tekst = detail_tekst(a)
-            woord = 'verkocht' if tekst == 'verkocht' else bevat(norm(tekst), DETAIL_SCHADE)
+            woord = 'verkocht' if tekst == 'verkocht' else bevat(zonder_garantietekst(norm(tekst)), DETAIL_SCHADE)
         except requests.HTTPError as e:
             woord = 'verkocht' if e.response.status_code in (404, 410) else None
         except Exception as e:

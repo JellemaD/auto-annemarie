@@ -1,6 +1,6 @@
 {
- "bijgewerkt": "2026-11-29 08:00",
- "versie": "1.23.1",
+ "bijgewerkt": "2026-11-29 11:06",
+ "versie": "1.24.0",
  "anwb_koerslijst": "https://www.anwb.nl/auto/koerslijst",
  "km_per_jaar": 12000,
  "segment_min": "C",
@@ -38,7 +38,7 @@
    "naam": "Toyota Auris"
   }
  ],
- "aantal_bekeken": 1113,
+ "aantal_bekeken": 1012,
  "aantal": 6,
  "autos": [
   {
@@ -87,6 +87,53 @@
    "geplaatst": "2026-06-20",
    "eerst_gezien": "2026-11-27",
    "nieuw": false
+  },
+  {
+   "id": "as24_a3658b26-d86b-4faf-8c93-22cf0ca85a5a",
+   "bron": "AutoScout24",
+   "merk": "Toyota",
+   "model": "Auris",
+   "titel": "Toyota Auris 1.8 Hybrid Now [Panoramadak Navi Camera]",
+   "prijs": 9909,
+   "km": 183301,
+   "jaar": 2015,
+   "brandstof": "Elektro/Benzine",
+   "plaats": "Den Haag",
+   "verkoper": "Vaartland.nl Den Haag",
+   "bedrijf": true,
+   "bak": "Automatisch",
+   "url": "https://www.autoscout24.nl/aanbod/toyota-auris-1-8-hybrid-now-panoramadak-navi-camera-elektro-benzine-zwart-cat_ma70mo18992-a3658b26-d86b-4faf-8c93-22cf0ca85a5a",
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/a3658b26-d86b-4faf-8c93-22cf0ca85a5a_008b970e-aa49-4c39-a238-381b9d26e3d2.jpg/480x360.webp",
+   "lengte": 4330,
+   "segment": "C",
+   "modelwoord": "auris",
+   "soort": "Hybride",
+   "gewicht": 1250,
+   "mrb": 49,
+   "verzekering": 32,
+   "brandstofkosten": 94,
+   "totale_kosten": 175,
+   "bereik_zomer": 800,
+   "bereik_winter": 800,
+   "score": 65.5,
+   "punten": {
+    "betrouwbaarheid": 29.8,
+    "bereik": 16.0,
+    "bouwjaar": 9.0,
+    "km": 4.5,
+    "kosten": 6.2
+   },
+   "betrouwbaarheid": 8.5,
+   "toelichting": "Ruimer dan de Yaris, zelfde techniek",
+   "levensduur_km": 320000,
+   "rest_jaar": 9,
+   "let_op": [
+    "Hoge kilometerstand"
+   ],
+   "kenteken": "HS-128-T",
+   "geplaatst": "2026-10-20",
+   "eerst_gezien": "2026-11-29",
+   "nieuw": true
   },
   {
    "id": "as24_9b6812ff-ff0f-4a61-9770-65e033b4b523",
