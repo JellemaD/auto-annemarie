@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-07 08:00",
+ "bijgewerkt": "2026-12-08 08:00",
  "versie": "1.24.0",
  "anwb_koerslijst": "https://www.anwb.nl/auto/koerslijst",
  "km_per_jaar": 12000,
@@ -38,8 +38,8 @@
    "naam": "Toyota Auris"
   }
  ],
- "aantal_bekeken": 695,
- "aantal": 4,
+ "aantal_bekeken": 708,
+ "aantal": 5,
  "autos": [
   {
    "id": "as24_5bd1a55d-a937-46cd-9b7d-cd6ea4be866a",
@@ -134,6 +134,53 @@
    "geplaatst": "2026-11-05",
    "eerst_gezien": "2026-11-21",
    "nieuw": false
+  },
+  {
+   "id": "as24_84c53a62-4e38-42ce-9204-b5ef7b59b7c8",
+   "bron": "AutoScout24",
+   "merk": "Toyota",
+   "model": "Auris",
+   "titel": "Toyota Auris 1.8 Hybrid Dynamic Automaat Dealerauto",
+   "prijs": 9950,
+   "km": 191895,
+   "jaar": 2015,
+   "brandstof": "Elektro/Benzine",
+   "plaats": "Uden",
+   "verkoper": "Autonique",
+   "bedrijf": true,
+   "bak": "Automatisch",
+   "url": "https://www.autoscout24.nl/aanbod/toyota-auris-1-8-hybrid-dynamic-automaat-dealerauto-elektro-benzine-grijs-cat_ma70gr201446ge1209va3721mt3579tr483297-84c53a62-4e38-42ce-9204-b5ef7b59b7c8",
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/84c53a62-4e38-42ce-9204-b5ef7b59b7c8_4322dda4-b2ee-4b1d-8a8b-36c6959ebf55.jpg/480x360.webp",
+   "lengte": 4330,
+   "segment": "C",
+   "modelwoord": "auris",
+   "soort": "Hybride",
+   "gewicht": 1250,
+   "mrb": 49,
+   "verzekering": 32,
+   "brandstofkosten": 94,
+   "totale_kosten": 175,
+   "bereik_zomer": 800,
+   "bereik_winter": 800,
+   "score": 65.0,
+   "punten": {
+    "betrouwbaarheid": 29.8,
+    "bereik": 16.0,
+    "bouwjaar": 9.0,
+    "km": 4.0,
+    "kosten": 6.2
+   },
+   "betrouwbaarheid": 8.5,
+   "toelichting": "Ruimer dan de Yaris, zelfde techniek",
+   "levensduur_km": 320000,
+   "rest_jaar": 9,
+   "let_op": [
+    "Hoge kilometerstand"
+   ],
+   "kenteken": "ZF-587-H",
+   "geplaatst": "2026-12-07",
+   "eerst_gezien": "2026-12-08",
+   "nieuw": true
   },
   {
    "id": "as24_a2d561cb-a38d-41a1-9e6c-35bba403f98f",
