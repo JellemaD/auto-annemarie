@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08 08:00",
+ "bijgewerkt": "2026-12-09 08:00",
  "versie": "1.24.0",
  "anwb_koerslijst": "https://www.anwb.nl/auto/koerslijst",
  "km_per_jaar": 12000,
@@ -38,7 +38,7 @@
    "naam": "Toyota Auris"
   }
  ],
- "aantal_bekeken": 708,
+ "aantal_bekeken": 713,
  "aantal": 5,
  "autos": [
   {
@@ -180,53 +180,6 @@
    "kenteken": "ZF-587-H",
    "geplaatst": "2026-12-07",
    "eerst_gezien": "2026-12-08",
-   "nieuw": true
-  },
-  {
-   "id": "as24_a2d561cb-a38d-41a1-9e6c-35bba403f98f",
-   "bron": "AutoScout24",
-   "merk": "Toyota",
-   "model": "Auris",
-   "titel": "Toyota Auris 1.8 Hybrid Comfort CAMERA l CRUISE l NETTE STAAT!",
-   "prijs": 9995,
-   "km": 220449,
-   "jaar": 2016,
-   "brandstof": "Elektro/Benzine",
-   "plaats": "Budel",
-   "verkoper": "Du Crocq Automotive",
-   "bedrijf": true,
-   "bak": "Automatisch",
-   "url": "https://www.autoscout24.nl/aanbod/toyota-auris-1-8-hybrid-comfort-camera-l-cruise-l-nette-staat-elektro-benzine-zwart-cat_ma70gr201446ge1209va3721mt3579tr2146-a2d561cb-a38d-41a1-9e6c-35bba403f98f",
-   "foto": "https://prod.pictures.autoscout24.net/listing-images/a2d561cb-a38d-41a1-9e6c-35bba403f98f_2ebff2f7-b10d-4a9d-87e1-d8ff92f8b214.jpg/480x360.webp",
-   "lengte": 4330,
-   "segment": "C",
-   "modelwoord": "auris",
-   "soort": "Hybride",
-   "gewicht": 1250,
-   "mrb": 49,
-   "verzekering": 32,
-   "brandstofkosten": 94,
-   "totale_kosten": 175,
-   "bereik_zomer": 800,
-   "bereik_winter": 800,
-   "score": 64.8,
-   "punten": {
-    "betrouwbaarheid": 29.8,
-    "bereik": 16.0,
-    "bouwjaar": 10.8,
-    "km": 2.0,
-    "kosten": 6.2
-   },
-   "betrouwbaarheid": 8.5,
-   "toelichting": "Ruimer dan de Yaris, zelfde techniek",
-   "levensduur_km": 320000,
-   "rest_jaar": 8,
-   "let_op": [
-    "Hoge kilometerstand"
-   ],
-   "kenteken": "SK-821-X",
-   "geplaatst": "2026-11-06",
-   "eerst_gezien": "2026-11-07",
    "nieuw": false
   },
   {
@@ -275,6 +228,53 @@
    "geplaatst": "2026-09-05",
    "eerst_gezien": "2026-10-27",
    "nieuw": false
+  },
+  {
+   "id": "as24_d16918f8-871a-40cd-9ebe-d345320de9c1",
+   "bron": "AutoScout24",
+   "merk": "Toyota",
+   "model": "Auris",
+   "titel": "Toyota Auris 1.8 Hybrid Lease | New HV-accu | Camera | Xenon |",
+   "prijs": 8495,
+   "km": 243396,
+   "jaar": 2015,
+   "brandstof": "Elektro/Benzine",
+   "plaats": "Apeldoorn",
+   "verkoper": "Autobedrijf Bakkenes",
+   "bedrijf": true,
+   "bak": "Automatisch",
+   "url": "https://www.autoscout24.nl/aanbod/toyota-auris-1-8-hybrid-lease-new-hv-accu-camera-xenon-elektro-benzine-wit-cat_ma70gr201446ge1209va3721mt3579tr3449-d16918f8-871a-40cd-9ebe-d345320de9c1",
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/d16918f8-871a-40cd-9ebe-d345320de9c1_6182b5a5-6e18-4907-9166-9ce60650e65d.jpg/480x360.webp",
+   "lengte": 4330,
+   "segment": "C",
+   "modelwoord": "auris",
+   "soort": "Hybride",
+   "gewicht": 1250,
+   "mrb": 49,
+   "verzekering": 30,
+   "brandstofkosten": 94,
+   "totale_kosten": 173,
+   "bereik_zomer": 800,
+   "bereik_winter": 800,
+   "score": 61.5,
+   "punten": {
+    "betrouwbaarheid": 29.8,
+    "bereik": 16.0,
+    "bouwjaar": 9.0,
+    "km": 0.4,
+    "kosten": 6.3
+   },
+   "betrouwbaarheid": 8.5,
+   "toelichting": "Ruimer dan de Yaris, zelfde techniek",
+   "levensduur_km": 320000,
+   "rest_jaar": 6,
+   "let_op": [
+    "Hoge kilometerstand"
+   ],
+   "kenteken": "J-517-LB",
+   "geplaatst": "2026-12-08",
+   "eerst_gezien": "2026-12-09",
+   "nieuw": true
   }
  ]
 }
