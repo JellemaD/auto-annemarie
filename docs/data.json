@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09 08:00",
+ "bijgewerkt": "2026-12-10 08:00",
  "versie": "1.24.0",
  "anwb_koerslijst": "https://www.anwb.nl/auto/koerslijst",
  "km_per_jaar": 12000,
@@ -38,7 +38,7 @@
    "naam": "Toyota Auris"
   }
  ],
- "aantal_bekeken": 713,
+ "aantal_bekeken": 729,
  "aantal": 5,
  "autos": [
   {
@@ -274,7 +274,7 @@
    "kenteken": "J-517-LB",
    "geplaatst": "2026-12-08",
    "eerst_gezien": "2026-12-09",
-   "nieuw": true
+   "nieuw": false
   }
  ]
 }
