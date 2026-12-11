@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10 08:00",
+ "bijgewerkt": "2026-12-11 08:00",
  "versie": "1.24.0",
  "anwb_koerslijst": "https://www.anwb.nl/auto/koerslijst",
  "km_per_jaar": 12000,
@@ -38,8 +38,8 @@
    "naam": "Toyota Auris"
   }
  ],
- "aantal_bekeken": 729,
- "aantal": 5,
+ "aantal_bekeken": 733,
+ "aantal": 6,
  "autos": [
   {
    "id": "as24_5bd1a55d-a937-46cd-9b7d-cd6ea4be866a",
@@ -150,7 +150,7 @@
    "bedrijf": true,
    "bak": "Automatisch",
    "url": "https://www.autoscout24.nl/aanbod/toyota-auris-1-8-hybrid-dynamic-automaat-dealerauto-elektro-benzine-grijs-cat_ma70gr201446ge1209va3721mt3579tr483297-84c53a62-4e38-42ce-9204-b5ef7b59b7c8",
-   "foto": "https://prod.pictures.autoscout24.net/listing-images/84c53a62-4e38-42ce-9204-b5ef7b59b7c8_4322dda4-b2ee-4b1d-8a8b-36c6959ebf55.jpg/480x360.webp",
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/84c53a62-4e38-42ce-9204-b5ef7b59b7c8_8c0971e2-e56e-4e7d-aaeb-8596ef545faa.jpg/480x360.webp",
    "lengte": 4330,
    "segment": "C",
    "modelwoord": "auris",
@@ -181,6 +181,53 @@
    "geplaatst": "2026-12-07",
    "eerst_gezien": "2026-12-08",
    "nieuw": false
+  },
+  {
+   "id": "as24_3b2efdb8-9f46-4615-88a8-12c10d024d70",
+   "bron": "AutoScout24",
+   "merk": "Toyota",
+   "model": "Auris",
+   "titel": "Toyota Auris 1.8 Hybrid Asp. 3 MND GAR | CLIMA | NAVI | PANO |",
+   "prijs": 7900,
+   "km": 237952,
+   "jaar": 2016,
+   "brandstof": "Elektro/Benzine",
+   "plaats": "Veldhoven",
+   "verkoper": "John van Hest Auto's",
+   "bedrijf": true,
+   "bak": "Automatisch",
+   "url": "https://www.autoscout24.nl/aanbod/toyota-auris-1-8-hybrid-asp-3-mnd-gar-clima-navi-pano-elektro-benzine-blauw-cat_ma70gr201446ge1209va2084mt3579tr483298-3b2efdb8-9f46-4615-88a8-12c10d024d70",
+   "foto": "",
+   "lengte": 4330,
+   "segment": "C",
+   "modelwoord": "auris",
+   "soort": "Hybride",
+   "gewicht": 1250,
+   "mrb": 49,
+   "verzekering": 30,
+   "brandstofkosten": 94,
+   "totale_kosten": 173,
+   "bereik_zomer": 800,
+   "bereik_winter": 800,
+   "score": 63.7,
+   "punten": {
+    "betrouwbaarheid": 29.8,
+    "bereik": 16.0,
+    "bouwjaar": 10.8,
+    "km": 0.8,
+    "kosten": 6.3
+   },
+   "betrouwbaarheid": 8.5,
+   "toelichting": "Ruimer dan de Yaris, zelfde techniek",
+   "levensduur_km": 320000,
+   "rest_jaar": 6,
+   "let_op": [
+    "Hoge kilometerstand"
+   ],
+   "kenteken": "NJG-50-B",
+   "geplaatst": "2026-12-10",
+   "eerst_gezien": "2026-12-11",
+   "nieuw": true
   },
   {
    "id": "as24_cdda63bc-aa09-4d51-bd16-e10adfe3c080",
