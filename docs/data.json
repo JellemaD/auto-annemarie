@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11 08:00",
+ "bijgewerkt": "2026-12-12 08:00",
  "versie": "1.24.0",
  "anwb_koerslijst": "https://www.anwb.nl/auto/koerslijst",
  "km_per_jaar": 12000,
@@ -38,7 +38,7 @@
    "naam": "Toyota Auris"
   }
  ],
- "aantal_bekeken": 733,
+ "aantal_bekeken": 743,
  "aantal": 6,
  "autos": [
   {
@@ -197,7 +197,7 @@
    "bedrijf": true,
    "bak": "Automatisch",
    "url": "https://www.autoscout24.nl/aanbod/toyota-auris-1-8-hybrid-asp-3-mnd-gar-clima-navi-pano-elektro-benzine-blauw-cat_ma70gr201446ge1209va2084mt3579tr483298-3b2efdb8-9f46-4615-88a8-12c10d024d70",
-   "foto": "",
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/3b2efdb8-9f46-4615-88a8-12c10d024d70_c13bef63-15fb-425f-9e18-708ec67a3a18.jpg/480x360.webp",
    "lengte": 4330,
    "segment": "C",
    "modelwoord": "auris",
@@ -227,7 +227,7 @@
    "kenteken": "NJG-50-B",
    "geplaatst": "2026-12-10",
    "eerst_gezien": "2026-12-11",
-   "nieuw": true
+   "nieuw": false
   },
   {
    "id": "as24_cdda63bc-aa09-4d51-bd16-e10adfe3c080",
