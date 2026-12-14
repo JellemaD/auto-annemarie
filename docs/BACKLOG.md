@@ -1,6 +1,10 @@
 # Backlog — Auto voor Annemarie
 
-*Bijgewerkt 12-11-2026*
+*Bijgewerkt 14-12-2026*
+
+> **OP PAUZE sinds 14-12-2026** (Durk): Annemarie heeft een auto gekocht, er wordt niets meer opgehaald. De site blijft staan
+> met de stand van 14-12-2026. **Weer aanzetten:** (1) GitHub → Actions → "Dagelijkse update" → Enable workflow;
+> (2) in `wekker/wrangler.toml` de crons terugzetten en `tools/wekker-deploy.ps1` draaien.
 
 > **Nog door Durk te bevestigen:** de verdeling over Nu / Volgende / Later hieronder is een voorstel.
 > Wat er op "Nu" staat, bepaalt Durk.

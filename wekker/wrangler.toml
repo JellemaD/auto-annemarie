@@ -5,4 +5,5 @@ workers_dev = false
 
 # UTC: 06:00 = 08:00 zomertijd, 07:00 = 08:00 wintertijd. De Worker kiest zelf de juiste.
 [triggers]
-crons = ["0 6 * * *", "0 7 * * *"]
+# OP PAUZE sinds 14-12-2026. Weer aan: crons = ["0 6 * * *", "0 7 * * *"] en opnieuw deployen.
+crons = []
